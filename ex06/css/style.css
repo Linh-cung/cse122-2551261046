@@ -1,0 +1,64 @@
+
+.container {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #E65100;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 24px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.cot-anh img {
+    width: 100%;
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+thead {
+    background-color: #E65100;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 10px 14px;
+    font-size: 15px;
+}
+
+.col-stt {
+    width: 60px;
+    text-align: center;
+}
+
+.col-ten {
+    text-align: left;
+}
+
+tbody tr {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E0D6C2;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FDF8EF;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
